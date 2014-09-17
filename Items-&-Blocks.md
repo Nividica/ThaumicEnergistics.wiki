@@ -8,7 +8,7 @@ Storage Components
 Storage Cells
 
 ## Blocks
-Arcane Crafting Terminal
+![](https://drive.google.com/uc?export=download&id=0B3XsROkASZNEZ3I0YTlTUXRZaGM)  Arcane Crafting Terminal
 
 Essentia Import Bus
 
