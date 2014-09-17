@@ -1,7 +1,5 @@
 ## Items
-Coalescence Core
-
-Diffusion Core
+![](https://drive.google.com/uc?export=download&id=0B3XsROkASZNEeTlCS3FNRGxzbjA)  Cores
 
 ![](https://drive.google.com/uc?export=download&id=0B3XsROkASZNEMjhac1pqa29BaGc)  Storage Components
 
