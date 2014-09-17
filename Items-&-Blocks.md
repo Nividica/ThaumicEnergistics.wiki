@@ -18,7 +18,7 @@ Essentia Level Emitter
 
 Essentia Storage Bus
 
-![](https://drive.google.com/uc?export=download&id=0B3XsROkASZNESGJ4alk4RHFzQ1k)Essentia Provider
+![](https://drive.google.com/uc?export=download&id=0B3XsROkASZNESGJ4alk4RHFzQ1k)  Essentia Provider
 
 Essentia Terminal
 
