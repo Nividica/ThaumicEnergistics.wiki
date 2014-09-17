@@ -5,7 +5,7 @@ Diffusion Core
 
 ![](https://drive.google.com/uc?export=download&id=0B3XsROkASZNEMjhac1pqa29BaGc)  Storage Components
 
-Storage Cells
+![](https://drive.google.com/uc?export=download&id=0B3XsROkASZNEYkRhY2RSclBLcWs)  Storage Cells
 
 ## Blocks
 ![](https://drive.google.com/uc?export=download&id=0B3XsROkASZNEZ3I0YTlTUXRZaGM)  Arcane Crafting Terminal
