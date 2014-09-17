@@ -3,7 +3,7 @@ Coalescence Core
 
 Diffusion Core
 
-Storage Components
+![](https://drive.google.com/uc?export=download&id=0B3XsROkASZNEMjhac1pqa29BaGc)  Storage Components
 
 Storage Cells
 
