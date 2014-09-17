@@ -22,4 +22,4 @@ Essentia Storage Bus
 
 Essentia Terminal
 
-Infusion Provider
+![](https://drive.google.com/uc?export=download&id=0B3XsROkASZNEVV8wcldxcnVST3M)  Infusion Provider
