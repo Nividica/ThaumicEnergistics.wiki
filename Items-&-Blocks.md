@@ -2,7 +2,8 @@
 [![](https://drive.google.com/uc?export=download&id=0B3XsROkASZNEeTlCS3FNRGxzbjA)  Cores]
 (https://github.com/Nividica/ThaumicEnergistics/wiki/Item_Cores)
 
-![](https://drive.google.com/uc?export=download&id=0B3XsROkASZNEMjhac1pqa29BaGc)  Storage Components
+[![](https://drive.google.com/uc?export=download&id=0B3XsROkASZNEMjhac1pqa29BaGc)  Storage Components]
+(https://github.com/Nividica/ThaumicEnergistics/wiki/Item_StorageComponents)
 
 ![](https://drive.google.com/uc?export=download&id=0B3XsROkASZNEYkRhY2RSclBLcWs)  Storage Cells
 
