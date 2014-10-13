@@ -5,7 +5,8 @@
 [![](https://drive.google.com/uc?export=download&id=0B3XsROkASZNEMjhac1pqa29BaGc)  Storage Components]
 (https://github.com/Nividica/ThaumicEnergistics/wiki/Item_StorageComponents)
 
-![](https://drive.google.com/uc?export=download&id=0B3XsROkASZNEYkRhY2RSclBLcWs)  Storage Cells
+[![](https://drive.google.com/uc?export=download&id=0B3XsROkASZNEYkRhY2RSclBLcWs)  Storage Cells]
+(https://github.com/Nividica/ThaumicEnergistics/wiki/Item_StorageCells)
 
 ## Blocks
 ![](https://drive.google.com/uc?export=download&id=0B3XsROkASZNEdEFTRnROY1h2b3c)  Arcane Crafting Terminal
