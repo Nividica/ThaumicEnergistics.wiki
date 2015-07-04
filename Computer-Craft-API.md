@@ -4,6 +4,8 @@ Once connected you can then access the provider through the peripheral module.
 For example _ep = peripheral.find("EssentiaProvider")_  
 Once the provider peripheral is accessed, you are ready to access the essentia storage system.  
 
+[An example program is provided here.](http://pastebin.com/LV7eMMsQ)
+
 ## Function List
 ### help()
 **Arguments:** None  
